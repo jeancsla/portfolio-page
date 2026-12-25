@@ -1,6 +1,7 @@
 # Arquivos do repositório que não devem virar URL pública
 tools/
 README.md
+AGENTS.md
 LICENSE
 .gitignore
 .icons-*/
