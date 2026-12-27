@@ -1,0 +1,17 @@
+# Arquivos do repositório que não devem virar URL pública
+tools/
+README.md
+AGENTS.md
+LICENSE
+.gitignore
+.icons-*/
+.git
+.github/
+.cloudflare/
+.vercelignore
+.assetsignore
+vercel.json
+cloudflare.config.ts
+package.json
+package-lock.json
+node_modules/
