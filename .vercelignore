@@ -5,3 +5,6 @@ AGENTS.md
 LICENSE
 .gitignore
 .icons-*/
+_headers
+.assetsignore
+cloudflare.config.ts
